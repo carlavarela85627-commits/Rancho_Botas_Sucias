@@ -1,0 +1,41 @@
+/* public/css/styless.css */
+
+/* Fuente principal para párrafos y textos generales */
+body {
+    background-color: #d2b48c !important;
+    color: #3d2314;
+    font-family: 'Paprika', system-ui; /* Usamos Paprika para el cuerpo */
+    line-height: 1.6;
+}
+
+/* Títulos principales con elegancia */
+h1, h2, h3, .nav-link-custom {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+}
+
+/* Frases especiales, decorativas o manuscritas (como la de la gallina) */
+.font-handwritten {
+    font-family: 'Pacifico', cursive;
+    color: #3d2314;
+}
+
+/* Color del texto del menú (Café fuerte) */
+.nav-link-custom {
+    color: #3d2314 !important; /* El café oscuro que usamos en el footer */
+    text-decoration: none;      /* Quita la línea de abajo */
+    font-family: 'Playfair Display', serif; /* Tu fuente elegante */
+    font-weight: bold;
+    font-size: 1.1rem;
+    transition: 0.3s;           /* Para que el cambio de color sea suave */
+}
+
+/* Color cuando pasas el mouse por encima (Efecto Hover) */
+.nav-link-custom:hover {
+    color: #8b7355 !important; /* Un café un poco más claro al señalar */
+}
+
+/* Color del enlace cuando estás en esa página (Activo) */
+.nav-link-custom.active {
+    border-bottom: 2px solid #3d2314; /* Una línea café abajo para saber dónde estás */
+}
